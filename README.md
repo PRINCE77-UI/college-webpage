@@ -268,28 +268,6 @@ Open the project in **Visual Studio Code** and use the **Live Server** extension
 
 ---
 
----
-
-## 🔮 Future Improvements
-
-Possible improvements for future versions include:
-
-* 📱 Complete mobile responsiveness
-* 🔐 Functional login system
-* 🗄️ Backend and database integration
-* 📝 Online admission system
-* 🔍 Functional search functionality
-* 📚 Student dashboard
-* 📅 Dynamic event calendar
-* 📰 Dynamic news management
-* 📧 Functional contact form
-* 🌐 Working navigation links
-* 🔗 Integration with university APIs
-* 🌙 Dark mode
-* ♿ Improved accessibility
-
----
-
 ## 🎯 Learning Outcomes
 
 Through this project, the following concepts were practiced:
