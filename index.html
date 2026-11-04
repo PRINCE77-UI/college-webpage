@@ -24,6 +24,13 @@
     <header class="main">
         <div class="logo"></div>
         <div class="nav">
+            <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round">
+                    <path class="ico-menu" d="M3 6h18M3 12h18M3 18h18" />
+                    <path class="ico-close" d="M5 5l14 14M19 5L5 19" />
+                </svg>
+            </button>
             <a href="">Academics<i class="ri-arrow-down-s-line"></i></a>
             <a href="">Admission & Aid<i class="ri-arrow-down-s-line"></i></a>
             <a href="">Life at university<i class="ri-arrow-down-s-line"></i></a>
@@ -588,7 +595,14 @@
             </div>
         </div>
     </footer>
-
+    <script>
+        const menuBtn = document.querySelector('.menu-btn');
+        const mainHeader = document.querySelector('header.main');
+        menuBtn.addEventListener('click', () => {
+            const open = mainHeader.classList.toggle('open');
+            menuBtn.setAttribute('aria-expanded', open);
+        });
+    </script>
 </body>
 
 </html>

@@ -1284,3 +1284,833 @@
     font-size: 20px;
     font-family: Arial, Helvetica, sans-serif;
 }
+
+/* =====================================================================
+   RESPONSIVE PATCH  -  paste this at the VERY END of style.css
+   Breakpoints: 1200 (small laptop) | 1100 (hamburger menu)
+                992 (tablet) | 768 (large phone) | 576 / 480 (phone)
+   ===================================================================== */
+
+/* ---------- Global helpers ---------- */
+img {
+    max-width: 100%;
+}
+
+/* hamburger button: hidden on desktop, shown <= 1100px */
+.menu-btn svg {
+    display: block;
+}
+
+.menu-btn .ico-close {
+    display: none;
+}
+
+.main.open .menu-btn .ico-menu {
+    display: none;
+}
+
+.main.open .menu-btn .ico-close {
+    display: inline;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 30px;
+    line-height: 1;
+    padding: 8px;
+    color: rgb(3, 44, 64);
+    cursor: pointer;
+}
+
+/* ---------- Recruiters marquee fix (all screens) ----------
+   Track is now exactly as wide as its content, so the -50% loop is seamless */
+.animation {
+    height: auto;
+    padding-bottom: 30px;
+    overflow: hidden;
+}
+
+.animation .slide-track {
+    width: max-content;
+    gap: 0;
+}
+
+.animation .slide {
+    padding: 0 25px;
+    flex-shrink: 0;
+}
+
+.animation .slide img {
+    display: block;
+    object-fit: contain;
+}
+
+/* text on photos: easier to read */
+.mou .text-box {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* =====================================================================
+   <= 1200px  (small laptops)
+   ===================================================================== */
+@media (max-width: 1200px) {
+
+    /* hero */
+    .pg1 .para {
+        margin-left: 40px;
+        width: 34%;
+    }
+
+    .pg1 .para .s {
+        font-size: 38px;
+    }
+
+    .pg1 .para .tex {
+        font-size: 22px;
+    }
+
+    .pg1 .pr {
+        background-size: contain;
+        background-position: center bottom;
+    }
+
+    .pg1 .pr .new {
+        width: 22%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        background-size: contain;
+        bottom: 8%;
+    }
+
+    /* programmes */
+    .pg2 {
+        height: auto;
+        padding-bottom: 60px;
+    }
+
+    .ma {
+        height: auto;
+        gap: 24px;
+        align-items: stretch;
+    }
+
+    .ma .image {
+        width: 28%;
+        height: auto;
+        min-height: 500px;
+    }
+
+    .ma .program {
+        width: 66%;
+        height: auto;
+        gap: 16px;
+        justify-content: flex-start;
+        align-items: stretch;
+    }
+
+    .ma .program .a,
+    .ma .program .b {
+        width: calc(33.333% - 11px);
+        height: auto;
+        min-height: 110px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 16px;
+        text-align: left;
+    }
+
+    .ma .program .a img,
+    .ma .program .b img {
+        margin: 0;
+        width: 44px;
+        flex-shrink: 0;
+    }
+
+    .ma .program .a h1,
+    .ma .program .b h1 {
+        margin: 0;
+        font-size: 18px;
+        line-height: 1.25;
+    }
+
+    /* campus list */
+    #campus {
+        height: auto;
+        padding: 50px 20px 60px;
+        overflow-x: clip;
+    }
+
+    #campus .facilities {
+        height: auto;
+        width: 100%;
+        margin-left: 0;
+        font-size: 24px;
+        gap: 14px 20px;
+    }
+
+    /* excellence */
+    .excellence {
+        gap: 24px;
+    }
+
+    .excellence .left {
+        width: 22%;
+        margin-left: 20px;
+    }
+
+    .excellence .left .icon {
+        font-size: 90px;
+    }
+
+    .excellence .left .head {
+        font-size: 32px;
+    }
+
+    .excellence .left .sub-head {
+        font-size: 20px;
+    }
+
+    .excellence .right {
+        width: 68%;
+        padding-right: 20px;
+    }
+
+    .excellence .right p {
+        font-size: 20px;
+    }
+
+    /* life on campus - text inside the photo tiles */
+    .life {
+        height: auto;
+        padding: 40px 24px 50px;
+    }
+
+    .life .main-box .festival .text,
+    .life .main-box .other .row1 .ab .text,
+    .life .main-box .other .row2 .r2 .text {
+        width: 90%;
+        left: 50%;
+        font-size: 18px;
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+    }
+
+    /* in focus */
+    .focus {
+        height: auto;
+        padding: 40px 20px 60px;
+    }
+
+    .focus .focus-cards {
+        height: auto;
+        gap: 24px;
+    }
+
+    .focus .focus-cards .card {
+        height: auto;
+    }
+
+    .focus .focus-cards .card img {
+        object-fit: cover;
+    }
+
+    /* footer */
+    .last {
+        height: auto;
+        padding: 40px 30px;
+    }
+
+    .last .col {
+        height: auto;
+    }
+
+    .last .download {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .last .download img {
+        margin-right: 0;
+    }
+}
+
+/* =====================================================================
+   <= 1100px  (header turns into hamburger menu)
+   ===================================================================== */
+@media (max-width: 1100px) {
+
+    .About .log {
+        display: none;
+    }
+
+    .About .navi {
+        width: 100%;
+        justify-content: flex-end;
+        gap: 24px;
+        padding: 0 20px;
+    }
+
+    .main {
+        padding: 0 20px;
+    }
+
+    .main .logo {
+        width: 180px;
+        background-size: contain;
+        background-position: left center;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .main .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        height: auto;
+        max-height: calc(100vh - 90px);
+        overflow-y: auto;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        padding: 8px 0;
+        background-color: antiquewhite;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .main.open .nav {
+        display: flex;
+    }
+
+    .main .nav a {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 24px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+}
+
+/* =====================================================================
+   <= 992px  (tablets)
+   ===================================================================== */
+@media (max-width: 992px) {
+
+    /* hero: stacked */
+    .pg1 {
+        height: auto;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 40px 24px 0;
+        gap: 10px;
+    }
+
+    .pg1 .para {
+        margin: 0;
+        width: 100%;
+        height: auto;
+    }
+
+    .pg1 .para .s {
+        height: auto;
+        padding: 24px;
+        border-radius: 12px;
+        font-size: 36px;
+    }
+
+    .pg1 .para .s h1 {
+        margin-top: 0;
+    }
+
+    .pg1 .para .arow {
+        height: 90px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .pg1 .para .arow svg {
+        margin-top: 10px;
+        width: 20px;
+        height: 80px;
+    }
+
+    .pg1 .para .tex {
+        height: auto;
+        text-align: center;
+    }
+
+    .pg1 .para .tex p {
+        margin-top: 10px;
+    }
+
+    .pg1 .pr {
+        width: min(100%, 520px);
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    /* programmes: stacked */
+    .ma {
+        flex-direction: column;
+    }
+
+    .ma .image {
+        width: 100%;
+        min-height: 0;
+        height: 280px;
+        background-position: center top;
+    }
+
+    .ma .program {
+        width: 100%;
+    }
+
+    .ma .program .a,
+    .ma .program .b {
+        width: calc(50% - 8px);
+    }
+
+    /* why us */
+    .us {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .us .container {
+        flex-wrap: wrap;
+        gap: 30px 0;
+    }
+
+    .us .box {
+        width: 50%;
+    }
+
+    .us .text {
+        width: 100%;
+        height: auto;
+        font-size: 20px;
+    }
+
+    /* excellence: stacked */
+    .excellence {
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+        padding: 40px 24px;
+    }
+
+    .excellence .left {
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+    }
+
+    .excellence .left .icon {
+        height: auto;
+        font-size: 80px;
+        line-height: 1;
+        margin-bottom: 10px;
+    }
+
+    .excellence .left .head,
+    .excellence .left .sub-head {
+        height: auto;
+        text-align: center;
+    }
+
+    .excellence .right {
+        width: 100%;
+        height: auto;
+        padding-right: 0;
+    }
+
+    .excellence .right p {
+        font-size: 18px;
+    }
+
+    /* life on campus: festival on top, rest in 2-column grid */
+    .life .main-box {
+        flex-direction: column;
+        height: auto;
+        gap: 16px;
+    }
+
+    .life .main-box .festival {
+        width: 100%;
+        height: 280px;
+    }
+
+    .life .main-box .other {
+        width: 100%;
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .life .main-box .other .row1,
+    .life .main-box .other .row2 {
+        display: contents;
+    }
+
+    .life .main-box .other .row1 .ab,
+    .life .main-box .other .row2 .r2 {
+        width: 100%;
+        height: 200px;
+    }
+
+    .life .main-box .other .row2 .r2:last-child {
+        grid-column: 1 / -1;
+    }
+
+    /* MoU: single column */
+    .mou .text-box {
+        right: 15px;
+        text-align: left;
+    }
+
+    .mou {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .mou .big {
+        flex-direction: column;
+        height: auto;
+        gap: 16px;
+    }
+
+    .mou .big .box1 {
+        width: 100%;
+        height: 320px;
+    }
+
+    .mou .big .box2 {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .mou .big .box2 .box2-1,
+    .mou .big .box2 .box2-2 {
+        height: 240px;
+        margin-top: 0;
+    }
+
+    .mou .box3 {
+        flex-direction: column;
+        height: auto;
+        gap: 16px;
+        margin-top: 16px;
+    }
+
+    .mou .box3 .box3-1,
+    .mou .box3 .box3-2,
+    .mou .box3 .box3-3 {
+        width: 100%;
+        height: 240px;
+    }
+
+    /* in focus */
+    .focus .focus-cards {
+        justify-content: center;
+    }
+
+    .focus .focus-cards .card {
+        width: calc(50% - 12px);
+    }
+
+    /* footer */
+    .last {
+        padding: 30px 24px;
+        gap: 10px;
+    }
+
+    .last .col {
+        flex: 1 1 40%;
+        margin: 10px 0;
+    }
+}
+
+/* =====================================================================
+   Stories: cards show photo + text always (no hover needed).
+   Applies on tablets/phones AND on any touch device
+   ===================================================================== */
+@media (max-width: 992px),
+(hover: none) {
+    .Stories {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .Stories .gallery {
+        height: auto;
+    }
+
+    .Stories .card {
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+    }
+
+    .Stories .card img {
+        height: 320px;
+        border-radius: 0;
+    }
+
+    .Stories .overlay,
+    .card:hover .overlay {
+        position: static;
+        display: block;
+        height: auto;
+        padding: 16px;
+        font-size: 15px;
+        line-height: 1.5;
+        background: rgb(16, 128, 104);
+    }
+
+    .Stories .overlay h1 {
+        font-size: 20px;
+        margin: 12px 0 4px;
+    }
+}
+
+/* touch devices have no hover, so hide the hover-preview photos */
+@media (hover: none) {
+    #campus .facilities span img {
+        display: none;
+    }
+}
+
+/* =====================================================================
+   <= 768px  (phones)
+   ===================================================================== */
+@media (max-width: 768px) {
+
+    /* top small bar becomes a scrollable strip */
+    .About {
+        height: 44px;
+    }
+
+    .About .navi {
+        justify-content: flex-start;
+        gap: 20px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 0 16px;
+        font-size: 13px;
+        scrollbar-width: none;
+    }
+
+    .About .navi::-webkit-scrollbar {
+        display: none;
+    }
+
+    .About .navi a {
+        flex-shrink: 0;
+        font-size: 13px;
+    }
+
+    .About .navi i {
+        flex-shrink: 0;
+    }
+
+    .main {
+        height: 70px;
+        padding: 0 12px 0 16px;
+    }
+
+    .main .logo {
+        width: 150px;
+    }
+
+    .main .nav {
+        max-height: calc(100vh - 70px);
+    }
+
+    /* section headings */
+    .pg2 h2,
+    .us h2,
+    #campus h2,
+    .life h2,
+    .Stories h2,
+    .mou h2,
+    .focus h2 {
+        font-size: 28px;
+        margin-bottom: 24px;
+    }
+
+    .animation h2 {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+
+    /* hero */
+    .pg1 {
+        padding: 24px 16px 0;
+    }
+
+    .pg1 .para .s {
+        font-size: 30px;
+        padding: 20px;
+    }
+
+    .pg1 .para .tex {
+        font-size: 18px;
+    }
+
+    /* programmes */
+    .pg2 {
+        padding: 40px 16px;
+    }
+
+    .pg2 .tabs {
+        justify-content: center;
+        gap: 6px 18px;
+    }
+
+    .pg2 .tabs a {
+        font-size: 14px;
+        padding-bottom: 10px;
+    }
+
+    .ma .image {
+        height: 220px;
+    }
+
+    .ma .program .a h1,
+    .ma .program .b h1 {
+        font-size: 16px;
+    }
+
+    /* campus */
+    #campus {
+        padding: 40px 16px 50px;
+    }
+
+    #campus .facilities {
+        font-size: 18px;
+        gap: 10px 16px;
+    }
+
+    /* life */
+    .life {
+        padding: 30px 16px 40px;
+    }
+
+    .life .main-box .festival {
+        height: 220px;
+    }
+
+    .life .main-box .other .row1 .ab,
+    .life .main-box .other .row2 .r2 {
+        height: 160px;
+    }
+
+    .life .main-box .festival .text,
+    .life .main-box .other .row1 .ab .text,
+    .life .main-box .other .row2 .r2 .text {
+        font-size: 15px;
+        bottom: 10px;
+    }
+
+    /* stories tabs */
+    .Stories .tabs {
+        flex-wrap: wrap;
+        gap: 12px 24px;
+        padding: 0 16px;
+        font-size: 14px;
+    }
+
+    /* MoU */
+    .mou {
+        padding: 30px 16px;
+    }
+
+    .mou .big .box1 {
+        height: 260px;
+    }
+
+    .mou .big .box2 .box2-1,
+    .mou .big .box2 .box2-2,
+    .mou .box3 .box3-1,
+    .mou .box3 .box3-2,
+    .mou .box3 .box3-3 {
+        height: 220px;
+    }
+
+    /* in focus */
+    .focus {
+        padding: 30px 16px 50px;
+    }
+
+    /* copyright strip */
+    .copy .end {
+        flex-direction: column;
+        height: auto;
+        padding: 16px;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .copy .end .e-left,
+    .copy .end .e-right {
+        width: 100%;
+        height: auto;
+    }
+
+    .copy .end .e-left p,
+    .copy .end .e-right p {
+        font-size: 14px;
+    }
+}
+
+/* =====================================================================
+   <= 576px  (small phones)
+   ===================================================================== */
+@media (max-width: 576px) {
+
+    .ma .program .a,
+    .ma .program .b {
+        width: 100%;
+        min-height: 80px;
+    }
+
+    .focus .focus-cards .card {
+        width: 100%;
+    }
+
+    .last .col {
+        flex: 1 1 100%;
+    }
+
+    .last {
+        padding: 30px 20px;
+    }
+}
+
+/* =====================================================================
+   <= 400px  (very small phones)
+   ===================================================================== */
+@media (max-width: 400px) {
+    .us .box {
+        width: 100%;
+    }
+
+    .life .main-box .other .row1 .ab,
+    .life .main-box .other .row2 .r2 {
+        height: 130px;
+    }
+
+    .pg1 .para .s {
+        font-size: 26px;
+    }
+}
